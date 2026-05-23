@@ -1,0 +1,31 @@
+# Xcode
+*.xcuserdata/
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+
+# Swift Package Manager
+.swiftpm/
+.build/
+
+# Python
+conversion/venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Downloaded artifacts
+conversion/emotion-ferplus-8.onnx
+conversion/FERPlus.mlpackage/
+
+# macOS
+.DS_Store
