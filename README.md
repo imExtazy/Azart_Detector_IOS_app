@@ -139,3 +139,4 @@ ContentView
 - **coremltools 8.x не поддерживает ONNX напрямую** (поддержка удалена с 7.x). Поэтому `convert.py` использует мост `onnx2torch`: ONNX → torch.nn.Module → torch.jit.trace → coremltools.convert. Результат — `FERPlus.mlpackage` (новый формат вместо устаревшего `.mlmodel`).
 - **`.mlpackage` vs `.mlmodel`**: спека упоминала `.mlmodel`, но при `convert_to="mlprogram"` coremltools всегда выдаёт `.mlpackage`. На API это не влияет — авто-генерируется тот же Swift-класс `FERPlus`.
 - **GENERATE_INFOPLIST_FILE = YES**: Xcode 14+ автогенерирует Info.plist из build-настроек. `NSCameraUsageDescription` зашит как `INFOPLIST_KEY_NSCameraUsageDescription` в pbxproj, отдельный `Info.plist`-файл не нужен.
+            
